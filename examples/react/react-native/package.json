@@ -3,7 +3,7 @@
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
-    "start": "expo start",
+    "start": "node init && expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
@@ -14,7 +14,7 @@
     "prettier": "prettier \"{.,src,src/**}/*.{md,js,jsx,ts,tsx,json}\"",
     "prettier:check": "pnpm prettier -c",
     "prettier:fix": "pnpm prettier -w",
-    "dev:check": "pnpm prettier:check & pnpm lint:check & pnpm type:check"
+    "dev:check": "node init && pnpm prettier:check & pnpm lint:check & pnpm type:check"
   },
   "dependencies": {
     "@react-native-community/netinfo": "6.0.2",

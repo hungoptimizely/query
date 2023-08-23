@@ -39,7 +39,7 @@
     "test:eslint": "eslint --ext .svelte,.ts ./src",
     "test:lib": "vitest run --coverage true",
     "test:lib:dev": "vitest watch",
-    "build": "svelte-package --input ./src --output ./build/lib"
+    "build": "node init && svelte-package --input ./src --output ./build/lib"
   },
   "devDependencies": {
     "@sveltejs/package": "^2.0.2",

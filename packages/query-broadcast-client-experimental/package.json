@@ -35,7 +35,7 @@
     "clean": "rimraf ./build",
     "test:eslint": "eslint --ext .ts,.tsx ./src",
     "test:types": "tsc",
-    "build:types": "tsc --build"
+    "build:types": "node init && tsc --build"
   },
   "dependencies": {
     "@tanstack/query-core": "workspace:*",
